@@ -1,0 +1,2 @@
+Welcome to the Space Engineers - Cargo Deliverence System : Station wiki!
+CDS was one of my first personal projects when i was student in college. It consist of two separate scripts: station and drone. It allows you create ground communications between several stations, for cargo transference. Using routing tables, matrices, Dijkstra function and gps coordinates, makes it possible. Currently it's a work in progress project. 
